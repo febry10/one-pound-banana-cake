@@ -1,3 +1,7 @@
+![competition](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5.svg)
+[![Rank](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/febry10/one-pound-banana-cake/rank.svg)](https://make.fun/c/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
+[![Reward](https://make.fun/badge/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5/febry10/one-pound-banana-cake/reward.svg)](https://make.fun/c/u-gentle-marten-81-one-pound-one-perfect-banana-cake-1136a5d5)
+
 # One Pound, One Perfect Banana Cake
 
 A program that writes one complete classic banana cake recipe to
